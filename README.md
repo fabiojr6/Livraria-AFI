@@ -63,7 +63,7 @@ O sistema utiliza um **modelo relacional** para organização das informações 
 ### 1️⃣ Clonar o repositório
 
 ```bash
-git clone https://github.com/seuusuario/livraria-afi.git
+git clone https://github.com/limmateech-sketch/livraria-afi.git
 cd livraria-afi
 ```
 
